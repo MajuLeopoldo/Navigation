@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.NavigationDrawer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/yellow_ml</item>
+        <item name="colorPrimaryVariant">#191D12</item>
+        <item name="android:statusBarColor">@color/yellow_ml</item>
+    </style>
+
+    <style name="Theme.NavigationDrawer" parent="Base.Theme.NavigationDrawer" />
+
+</resources>

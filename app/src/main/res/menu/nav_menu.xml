@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:title="Início"
+            android:icon="@drawable/home"/>
+
+        <item
+            android:id="@+id/nav_eletronics"
+            android:title="Eletrônicos"
+            android:icon="@drawable/electronics"/>
+
+        <item
+            android:id="@+id/nav_fashion"
+            android:title="Moda"
+            android:icon="@drawable/fashion"/>
+
+        <item
+            android:id="@+id/nav_offers"
+            android:title="Ofertas"
+            android:icon="@drawable/offers"/>
+
+        <item
+            android:id="@+id/nav_cart"
+            android:title="Carrinho"
+            android:icon="@drawable/cart"/>
+
+        <item
+            android:id="@+id/nav_help"
+            android:title="Ajuda"
+            android:icon="@drawable/help"/>
+
+    </group>
+
+</menu>
